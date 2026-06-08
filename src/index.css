@@ -1,0 +1,62 @@
+/* =====================================================
+   index.css — Глобальные стили, CSS переменные
+   Тема: CapCut Dark — тёмный редактор, жёлтые акценты
+   ===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+:root {
+  --bg-base: #0d0d0f;
+  --bg-surface: #161618;
+  --bg-card: #1e1e22;
+  --bg-hover: #26262c;
+  --bg-active: #2a2a32;
+  --accent: #ffe135;
+  --accent-dim: rgba(255,225,53,0.15);
+  --accent-glow: rgba(255,225,53,0.4);
+  --accent-in: #4ade80;
+  --accent-out: #f87171;
+  --text-primary: #f0f0f2;
+  --text-secondary: #8a8a9a;
+  --text-muted: #4a4a5a;
+  --border: rgba(255,255,255,0.06);
+  --border-accent: rgba(255,225,53,0.3);
+  --radius: 6px;
+  --radius-lg: 10px;
+  --font: 'DM Sans', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body { height: 100%; background: var(--bg-base); color: var(--text-primary); font-family: var(--font); }
+
+#root { height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
+
+kbd {
+  background: var(--bg-card);
+  border: 1px solid var(--border-accent);
+  border-radius: 3px;
+  padding: 1px 5px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+}
+
+button { cursor: pointer; border: none; font-family: var(--font); }
+button:disabled { opacity: 0.35; cursor: not-allowed; }
+
+select {
+  background: var(--bg-card);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-family: var(--font);
+  cursor: pointer;
+}
+select:focus { outline: none; border-color: var(--accent); }
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--bg-active); border-radius: 10px; }
+
